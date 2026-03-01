@@ -1,0 +1,1016 @@
+/* Font and Base Styles */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: 'Segoe UI', sans-serif;
+}
+
+/* Custom Nav Link Styling */
+.custom-nav-links .nav-item {
+  list-style: none;
+  font-size: 16px;
+  color: #333;
+  cursor: pointer;
+  font-weight: 400;
+  transition: 0.3s;
+}
+
+.custom-nav-links .nav-item:hover {
+  color: #7b2ff7;
+}
+
+/* Gradient Button - Same as your original */
+.signup-btn {
+  background: linear-gradient(135deg, #7b2ff7, #9f5eff);
+  border: none;
+  padding: 10px 28px;
+  color: white;
+  border-radius: 30px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: 0.3s;
+  white-space: nowrap;
+}
+
+.signup-btn:hover {
+  opacity: 0.9;
+  transform: translateY(-1px);
+}
+
+/* Hamburger transition for mobile */
+.navbar-collapse {
+  transition: all 0.3s ease-in-out;
+}
+
+/*------------------------------Hero section---------------------------- */
+/* Import Google Fonts for Material Look */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700;800&display=swap');
+
+.hero-section {
+  background-color: #8a3ffc; /* Purple Background from Image */
+  min-height: 90vh;
+  padding: 80px 0;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+}
+
+.hero-title {
+  font-size: 3.5rem;
+  line-height: 1.2;
+  letter-spacing: -0.02em;
+}
+
+/* Material Typography Styling */
+.stat-item h2 {
+  font-size: 2.5rem;
+  letter-spacing: -1px;
+}
+
+.stat-item p {
+  max-width: 150px;
+  line-height: 1.4;
+}
+
+/* Image Wrapper and Animation */
+.hero-image-wrapper {
+  position: relative;
+  display: inline-block;
+}
+
+.main-hero-img {
+  max-height: 500px;
+  z-index: 2;
+  position: relative;
+}
+
+/* Responsive adjustments */
+@media (max-width: 991px) {
+  .hero-title {
+    font-size: 2.5rem;
+  }
+  .hero-section {
+    text-align: center;
+  }
+  .stat-item {
+    margin: 0 auto;
+  }
+  .d-flex.gap-5 {
+    justify-content: center;
+  }
+}
+
+
+
+/* feature section--------------------- */
+/* Import Material Font */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+:root {
+  --material-purple: #7b2ff7;
+  --material-bg: #f8f9fa;
+  --font-main: 'Inter', sans-serif;
+}
+
+.features-section {
+  font-family: var(--font-main);
+  background-color: #ffffff;
+}
+
+/* Material Typography Overrides */
+.features-section h2 {
+  letter-spacing: -0.03em;
+  color: #111827 !important;
+}
+
+.sub-badge {
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  font-size: 0.85rem;
+  font-weight: 700;
+  background: linear-gradient(135deg, #7b2ff7, #9f5eff);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.lead-custom {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #4b5563;
+}
+
+/* Card Styling */
+.feature-card-bootstrap {
+  background: var(--material-bg);
+  border-radius: 24px;
+  border: 1px solid rgba(0,0,0,0.03);
+  transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.feature-card-bootstrap:hover {
+  transform: translateY(-10px);
+  background: #ffffff;
+  box-shadow: 0 20px 40px rgba(123, 47, 247, 0.12);
+  border-color: rgba(123, 47, 247, 0.1);
+}
+
+/* Material-style Image Container */
+.image-box-material {
+  background: rgba(123, 47, 247, 0.05);
+  border-radius: 20px;
+  padding: 30px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.feature-card-bootstrap img {
+  transition: transform 0.3s ease;
+}
+
+.feature-card-bootstrap:hover img {
+  transform: scale(1.05);
+}
+
+/* Bootstrap Responsive Tweaks */
+@media (max-width: 768px) {
+  .features-section h2 {
+    font-size: 2rem;
+  }
+}
+/* ---------------follow up section---------------------- */
+/* Typography: Inter is the standard for Material-style UI */
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap');
+
+.fu-section {
+  /* background: radial-gradient(circle at top left, #7c3aed, #4c1d95); */
+   background-color: #8a3ffc;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+}
+
+/* Material Typography Settings */
+.fu-title-main {
+  font-size: clamp(2.5rem, 5vw, 3.5rem);
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+}
+
+.fu-eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.15em;
+  font-size: 0.75rem;
+  font-weight: 700;
+  color: rgba(255, 255, 255, 0.7);
+}
+
+.lead-text {
+  font-size: 1.05rem;
+  line-height: 1.6;
+}
+
+/* Image Height Adjustment */
+.fu-media-wrapper {
+  border-radius: 24px;
+  overflow: hidden;
+  background: white;
+ 
+  transition: transform 0.5s ease;
+}
+
+.fu-large-image {
+  min-height: 500px; 
+  object-fit: contain;
+  object-position: left top;
+}
+
+.fu-media-wrapper:hover {
+  transform: scale(1.02);
+}
+
+/* List Styling */
+.fu-list-material li span:first-child {
+  background: rgba(255, 255, 255, 0.2);
+  width: 22px;
+  height: 22px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 50%;
+  font-size: 0.7rem;
+}
+
+.fu-amp {
+  color: #c4b5fd;
+  font-style: italic;
+}
+
+/* Responsive Tweaks */
+@media (max-width: 991px) {
+  .fu-large-image {
+    min-height: auto; /* Allow natural height on mobile */
+  }
+  .fu-title-main {
+    font-size: 2rem;
+  }
+}
+
+/* ----------------smart solution section------------------ */
+.ss-section {
+  /* background: radial-gradient(circle at top left, #7c3aed, #4c1d95); */
+   background-color: #8a3ffc;
+  color: #ffffff;
+  font-family: 'Inter', sans-serif;
+  overflow: hidden;
+}
+
+.ss-eyebrow {
+  font-size: 13px;
+  font-weight: 700;
+  letter-spacing: 1px;
+  color: #c4b5fd;
+}
+
+.ss-title {
+  font-size: clamp(2.5rem, 4vw, 3.5rem);
+  line-height: 1.1;
+  letter-spacing: -0.02em;
+}
+
+/* Card Styling - Matching the Screenshot */
+.ss-card {
+  background: #ffffff;
+  border-radius: 16px; /* Material rounded corners */
+  padding: 40px 30px; /* More vertical padding to give it that "height" */
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  border: none;
+  height: 100%;
+  min-height: 240px; /* Fixed height feel from screenshot */
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.15);
+  transition: transform 0.3s ease;
+}
+
+.ss-card:hover {
+  transform: translateY(-5px);
+}
+
+/* Icon with the "Blob" background from screenshot */
+.ss-icon-container {
+  position: relative;
+  width: 60px;
+  height: 60px;
+  margin-bottom: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ss-blob {
+  position: absolute;
+  width: 50px;
+  height: 50px;
+  background: #ede9fe; /* Light purple blob */
+  border-radius: 40% 60% 70% 30% / 40% 50% 60% 50%; /* Organic shape */
+  opacity: 0.7;
+  z-index: 1;
+}
+
+.ss-icon-img {
+  font-size: 32px;
+  position: relative;
+  z-index: 2;
+  filter: grayscale(100%) sepia(100%) hue-rotate(240deg) brightness(80%); /* Makes emoji/icon look purple */
+}
+
+.ss-card-title {
+  color: #1e293b;
+  font-weight: 700;
+  font-size: 1.5rem;
+  margin-bottom: 12px;
+}
+
+.ss-card-text {
+  color: #475569;
+  font-size: 1rem;
+  line-height: 1.5;
+  margin: 0;
+}
+
+.ss-primary-btn {
+  background: #fff;
+  color: #4c1d95;
+  font-weight: 600;
+  padding: 12px 35px;
+  border-radius: 8px;
+}
+
+/* Responsive Grid adjustment */
+@media (min-width: 992px) {
+  .col-lg-5 {
+    width: 45%; /* Keeps cards slightly narrower and centered */
+  }
+}
+
+/*----------------add templates section------------------ */
+/* Section & Typography */
+.at-section {
+  /* background: radial-gradient(circle at top left, #7c3aed, #4c1d95); */
+   background-color:#f3f4ff;
+  /* color: #ffffff; */
+  font-family: 'Inter', -apple-system, system-ui, sans-serif;
+  overflow: hidden;
+}
+
+.at-eyebrow {
+  font-size: 13px;
+  font-weight: 800;
+  letter-spacing: 0.15em;
+  color: #c4b5fd;
+}
+
+.at-title {
+  font-size: clamp(2.2rem, 5vw, 3.2rem);
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+}
+
+/* Step Marker Logic */
+.at-marker-area {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  position: relative;
+}
+
+.at-number {
+  width: 50px;
+  height: 50px;
+  min-width: 50px;
+  /* background: #ffffff; */
+  color: #5b21ff;
+  border-radius: 50%;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-weight: 800;
+  font-size: 1.25rem;
+  z-index: 2;
+}
+
+.at-line {
+  position: absolute;
+  top: 50px;
+  width: 2px;
+  height: 180%; /* Connects the markers visually */
+  background: rgba(255, 255, 255, 0.15);
+  z-index: 1;
+}
+
+/* Content Area */
+.at-step-title {
+  font-size: 1.75rem;
+  letter-spacing: -0.01em;
+}
+
+.at-step-text {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #6b7280;
+  max-width: 480px;
+}
+
+/* Image Container */
+.at-img-wrapper {
+  /* background: rgba(255, 255, 255, 0.07); */
+  /* border: 1px solid rgba(255, 255, 255, 0.1); */
+  /* border-radius: 24px; */
+  /* transition: transform 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275); */
+}
+
+/* .at-img-wrapper:hover {
+  transform: translateY(-10px) rotate(1deg);
+} */
+
+/* Responsive Handling */
+@media (max-width: 767px) {
+  .at-line {
+    display: none; /* Hide connector on mobile stacking */
+  }
+  .at-text-block {
+    text-align: left;
+  }
+  .at-img-wrapper {
+    margin-top: 1rem;
+  }
+}
+
+
+/* -------add enquiry section------------- */
+:root {
+  --eg-bg-grad: radial-gradient(circle at top left, #7c3aed, #4c1d95);
+  --eg-text-light: #e5e7eb;
+  --eg-text-muted: #cbd5f5;
+  --eg-surface: #ffffff;
+  --eg-border: rgba(15, 23, 42, 0.08);
+  --eg-radius-lg: 18px;
+  --eg-shadow-lg: 0 18px 45px rgba(15, 23, 42, 0.28);
+}
+
+.eg-section {
+  /* background-image: var(--eg-bg-grad); */
+  /* background: radial-gradient(circle at top left, #7c3aed, #4c1d95); */
+   background-color: #8a3ffc;
+  color: #ffffff;
+  font-family: 'Inter', -apple-system, system-ui, sans-serif;
+  overflow: hidden;
+  padding: 80px 0; /* Bootstrap container handles side padding */
+  /* color: #f9fafb; */
+  /* font-family: system-ui, -apple-system, sans-serif; */
+}
+
+.eg-inner {
+  max-width: 1120px;
+}
+
+/* Typography Styling - Kept exactly the same */
+.eg-eyebrow {
+  margin: 0 0 10px;
+  text-transform: uppercase;
+  letter-spacing: 0.18em;
+  font-size: 11px;
+  color: rgba(224, 231, 255, 0.9);
+}
+
+.eg-title {
+  margin: 0 0 16px;
+  font-size: 40px;
+  line-height: 1.05;
+  letter-spacing: -0.03em;
+  font-weight: 700;
+}
+
+.eg-lead {
+  margin: 0 0 18px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--eg-text-muted);
+}
+
+.eg-subtitle {
+  margin: 0 0 10px;
+  font-size: 18px;
+  font-weight: 600;
+  color: var(--eg-text-light);
+}
+
+/* Custom List Styling */
+.eg-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.eg-list li {
+  position: relative;
+  padding-left: 22px;
+  font-size: 14px;
+  line-height: 1.7;
+  color: var(--eg-text-light);
+  margin-top: 8px;
+}
+
+.eg-list li::before {
+  content: "•";
+  position: absolute;
+  left: 6px;
+  top: 3px;
+  font-size: 18px;
+  color: #c4b5fd;
+}
+
+/* Card & Image Styling */
+.eg-card {
+  background: var(--eg-surface);
+  border-radius: var(--eg-radius-lg);
+  border: 1px solid var(--eg-border);
+  box-shadow: var(--eg-shadow-lg);
+  overflow: hidden; /* Ensures image doesn't break border radius */
+}
+
+.eg-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  object-fit: contain;
+}
+
+/* Small UI tweak for mobile titles */
+@media (max-width: 768px) {
+  .eg-title {
+    font-size: 32px;
+  }
+}
+
+/* -----------dashboard section-------------- */
+:root {
+  --dh-bg-top: #f4f4ff;
+  --dh-bg-bottom: #6d28ff;
+  --dh-text-main: #0f172a;
+  --dh-text-muted: #6b7280;
+  --dh-accent: #7c3aed;
+  --dh-surface: #ffffff;
+  --dh-border: rgba(15, 23, 42, 0.08);
+  --dh-radius-xl: 26px;
+  --dh-shadow-lg: 0 24px 60px rgba(15, 23, 42, 0.25);
+}
+
+.dh-section {
+  /* Kept your exact background split */
+  background: linear-gradient(to bottom, var(--dh-bg-top) 60%, var(--dh-bg-bottom) 60%);
+  /* background: #8a3ffc;; */
+  padding: 80px 0;
+  font-family: system-ui, -apple-system, sans-serif;
+}
+
+.dh-inner {
+  max-width: 1120px;
+}
+
+/* Heading styles kept the same */
+.dh-title {
+  font-size: 40px;
+  line-height: 1.15;
+  letter-spacing: -0.03em;
+  font-weight: 700;
+  color: var(--dh-text-main);
+}
+
+.dh-subtitle {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--dh-text-muted);
+  max-width: 640px;
+}
+
+/* Media Card styles kept the same */
+.dh-media-card {
+  border-radius: var(--dh-radius-xl);
+  background: var(--dh-surface);
+  border: 1px solid var(--dh-border);
+  box-shadow: var(--dh-shadow-lg);
+  overflow: hidden;
+}
+
+.dh-media-video {
+  display: block;
+  object-fit: cover;
+  border-radius: var(--dh-radius-xl);
+}
+
+/* Metric styling kept the same */
+.dh-metrics-row {
+  color: #f9fafb;
+}
+
+.dh-metric-value {
+  font-size: 26px;
+  font-weight: 700;
+  letter-spacing: -0.03em;
+  margin-bottom: 4px;
+}
+
+.dh-metric-label {
+  font-size: 13px;
+  line-height: 1.6;
+  opacity: 0.9;
+}
+
+/* Optional: Subtle border between metrics on desktop only */
+@media (min-width: 576px) {
+  .dh-border-light {
+    border-left: 1px solid rgba(255, 255, 255, 0.15);
+    border-right: 1px solid rgba(255, 255, 255, 0.15);
+  }
+}
+
+/* Responsive Font Tweak */
+@media (max-width: 768px) {
+  .dh-title {
+    font-size: 32px;
+  }
+}
+
+/* ----------------Reporting Section Styles---------------- */
+:root {
+  --rp-bg: #6d28ff;
+  --rp-panel-bg: #f3f4ff;
+  --rp-text-main: #0f172a;
+  --rp-text-muted: #6b7280;
+  --rp-card-bg: #ffffff;
+  --rp-card-border: rgba(15, 23, 42, 0.08);
+  --rp-radius-xl: 22px;
+  --rp-radius-lg: 18px;
+  --rp-shadow-lg: 0 20px 50px rgba(15, 23, 42, 0.2);
+}
+
+/* Main Section Wrapper */
+.rp-section {
+  /* background: var(--rp-bg); */
+  background: #8a3ffc;;
+  padding: 100px 0; /* Vertical spacing adjusted */
+  color: #f9fafb;
+  font-family: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+}
+
+/* Inner Container - Wider for better screenshot visibility */
+.rp-inner {
+  max-width: 1300px; /* Increased from 1120px for larger image area */
+  margin: 0 auto;
+}
+
+/* Heading styles */
+.rp-title {
+  font-size: 42px; /* Increased from 36px */
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  margin-bottom: 8px;
+}
+
+.rp-title-sub {
+  font-size: 22px;
+  opacity: 0.9;
+  font-weight: 400;
+}
+
+/* The light blue background panel style around both cards */
+.rp-grid-panel {
+  background: var(--rp-panel-bg);
+  border-radius: var(--rp-radius-xl);
+  padding: 40px 20px; /* Internal padding increased */
+}
+
+/* Card Styling - Standard card with clean look */
+.rp-card {
+  background: var(--rp-card-bg);
+  border-radius: var(--rp-radius-lg);
+  border: 1px solid var(--rp-card-border);
+  box-shadow: var(--rp-shadow-lg);
+  padding: 28px; /* Standard internal padding for spacious look */
+  transition: transform 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+  display: flex;
+  flex-direction: column;
+}
+
+.rp-card:hover {
+  transform: translateY(-8px);
+}
+
+/* --- IMAGE WRAPPER (Updated for increased scale) --- */
+.rp-card-media-wrapper {
+  width: 100%;
+  height: 350px; /* Increased height as requested for detailed reports to be visible */
+  border-radius: 12px;
+  overflow: hidden;
+  margin-bottom: 24px;
+  background: #ffffff; /* Dashboard background */
+  display: flex;
+  align-items: center; 
+  justify-content: center;
+  padding: 12px; /* Slight margin around screenshot */
+  border: 1px solid rgba(0, 0, 0, 0.04);
+}
+
+.rp-card-image {
+  max-width: 100%;
+  max-height: 100%; 
+  width: auto; 
+  height: auto; 
+  display: block;
+  object-fit: contain; /* Sabse important: image kategi nahi, puri dikhegi */
+  image-rendering: -webkit-optimize-contrast; /* Text clear dikhne ke liye */
+}
+
+/* Card Text Styling */
+.rp-card-title {
+  font-size: 24px; /* Slightly larger */
+  font-weight: 700;
+  color: var(--rp-text-main);
+  margin-bottom: 12px;
+}
+
+.rp-card-text {
+  font-size: 16px; /* Body text scale bumped up */
+  line-height: 1.7;
+  color: var(--rp-text-muted);
+  margin: 0;
+}
+
+/* Responsive adjustments for new scale */
+@media (max-width: 991px) {
+  .rp-card-media-wrapper {
+    height: 280px; /* Mid-screen height */
+  }
+  .rp-title {
+    font-size: 34px;
+  }
+}
+
+@media (max-width: 576px) {
+  .rp-card-media-wrapper {
+    height: 220px; /* Mobile screen height */
+  }
+}
+/* -----------------------------visa section---------- */
+:root {
+  --ch-bg-grad: linear-gradient(180deg, #6f34ff 0%, #4c1d95 100%);
+  --ch-card-bg: #ffffff;
+  --ch-text-main: #0f172a;
+  --ch-text-muted: #64748b;
+  --ch-accent: #7c3aed;
+  --ch-radius: 28px;
+  --ch-shadow: 0 25px 50px rgba(0, 0, 0, 0.25);
+}
+
+/* 1. Main Section & Container */
+.vi-section{
+   background: #8a3ffc;;
+  padding: 50px 0;
+  color: #ffffff;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+.ch-section {
+  /* background: var(--ch-bg-grad); */
+  background: #8a3ffc;;
+  padding: 100px 0;
+  color: #ffffff;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+.ch-inner {
+  max-width: 1250px; /* Wider layout for better card breathing room */
+  margin: 0 auto;
+}
+
+.ch-main-title, .vi-title {
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+}
+
+.ch-main-subtitle {
+  font-size: 18px;
+  opacity: 0.85;
+  margin-bottom: 50px;
+}
+
+/* 2. Card Symmetry & Layout */
+.ch-feature-card {
+  background: var(--ch-card-bg);
+  border-radius: var(--ch-radius);
+  overflow: hidden;
+  box-shadow: var(--ch-shadow);
+  transition: all 0.4s cubic-bezier(0.165, 0.84, 0.44, 1);
+  border: 1px solid rgba(255, 255, 255, 0.1);
+  display: flex;
+  flex-direction: column;
+  width: 100%; 
+  height: 100%; /* Ensures all cards in a row have identical height */
+}
+
+.ch-feature-card:hover {
+  transform: translateY(-12px);
+  box-shadow: 0 40px 80px rgba(0, 0, 0, 0.35);
+}
+
+/* 3. Image Area - Sharp & Clear Adjustment */
+.ch-card-media {
+  background: #ffffff; /* White background is best for dashboard screenshots */
+  padding: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 340px; /* Sufficient height for detailed reports */
+  border-bottom: 1px solid #f1f5f9;
+  overflow: hidden; /* To contain the zoom effect */
+  position: relative;
+}
+
+.ch-img {
+  max-width: 100%;
+  max-height: 100%;
+  width: auto;
+  height: auto;
+  object-fit: contain; /* Prevents cropping */
+  display: block;
+  
+  /* --- Sharpness Fix for Blur Issues --- */
+  image-rendering: -webkit-optimize-contrast; /* Best for Chrome/Safari text clarity */
+  image-rendering: crisp-edges;               /* For Firefox sharpness */
+  transform: translateZ(0);                  /* GPU acceleration for better rendering */
+  transition: transform 0.6s ease;           /* Smooth zoom on hover */
+}
+
+/* Subtle zoom when user hovers over card to see image details */
+.ch-feature-card:hover .ch-img {
+  transform: scale(1.05);
+}
+
+/* 4. Content Area */
+.ch-card-content {
+  padding: 35px;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1; /* Pushes content to fill the card height equally */
+}
+
+.ch-eyebrow {
+  display: block;
+  text-transform: uppercase;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  color: var(--ch-accent);
+  margin-bottom: 10px;
+}
+
+.ch-title {
+  color: var(--ch-text-main);
+  font-size: 26px;
+  font-weight: 700;
+  margin-bottom: 14px;
+}
+
+.ch-text {
+  color: var(--ch-text-muted);
+  font-size: 16px;
+  line-height: 1.7;
+  margin: 0;
+}
+
+/* 5. Responsive Spacing */
+@media (max-width: 991px) {
+  .ch-main-title { font-size: 34px; }
+  .ch-card-media { height: 280px; }
+  .ch-section { padding: 70px 0; }
+}
+
+@media (max-width: 576px) {
+  .ch-card-media { height: 220px; padding: 15px; }
+  .ch-card-content { padding: 25px; }
+}
+
+/* --------faq-section------------- */
+:root {
+  /* Project Theme Gradient */
+  --fq-bg-grad: linear-gradient(180deg, #6f34ff 0%, #4c1d95 100%);
+  --fq-text-main: #ffffff;
+  --fq-text-sub: #e6e9fb;
+  --fq-accent: #c4b5fd;
+  --fq-chip-bg: #ffffff;
+  --fq-radius: 50px;
+}
+
+/* Section Wrapper */
+.fq-section {
+  /* background: var(--fq-bg-grad); */
+  background: #8a3ffc;;
+  color: var(--fq-text-main);
+  padding: 100px 0;
+  font-family: 'Inter', system-ui, -apple-system, sans-serif;
+}
+
+/* Header */
+.fq-title {
+  font-size: 42px;
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  margin-bottom: 12px;
+}
+
+.fq-subtitle {
+  font-size: 16px;
+  line-height: 1.6;
+  max-width: 600px;
+  color: var(--fq-text-sub);
+  opacity: 0.9;
+}
+
+/* FAQ Item Styling */
+.fq-number {
+  font-weight: 800;
+  font-size: 19px;
+  color: var(--fq-accent);
+}
+
+.fq-q {
+  font-size: 21px;
+  font-weight: 700;
+  margin: 0;
+  line-height: 1.3;
+}
+
+.fq-a {
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--fq-text-sub);
+  opacity: 0.85;
+}
+
+/* List Style FAQ */
+.fq-list {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.fq-list li {
+  position: relative;
+  padding-left: 20px;
+  font-size: 15px;
+  line-height: 1.7;
+  color: var(--fq-text-sub);
+  margin-bottom: 8px;
+}
+
+.fq-list li::before {
+  content: "•";
+  position: absolute;
+  left: 0;
+  font-size: 20px;
+  color: var(--fq-accent);
+  line-height: 1;
+}
+
+/* CTA Chip */
+.fq-chip {
+  background: var(--fq-chip-bg);
+  color: #0f172a;
+  border-radius: var(--fq-radius);
+  font-weight: 600;
+  font-size: 14px;
+  box-shadow: 0 15px 35px rgba(0, 0, 0, 0.2);
+}
+
+.fq-link {
+  color: #4338ca;
+  text-decoration: none;
+  border-bottom: 2px solid #c4b5fd;
+  transition: all 0.2s ease;
+}
+
+.fq-link:hover {
+  color: #1e1b4b;
+  border-bottom-color: #4338ca;
+}
+
+/* Responsive Fixes */
+@media (max-width: 768px) {
+  .fq-section { padding: 70px 0; }
+  .fq-title { font-size: 32px; }
+  .fq-q { font-size: 19px; }
+}
