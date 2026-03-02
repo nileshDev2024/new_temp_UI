@@ -15,6 +15,9 @@ import ReportingSection from './component/ReportingSection.jsx'
 import VisaInfoSection from './component/VisaInfoSection.jsx'
 import CombinedHistorySection from './component/CombinedHistorySection.jsx'
 import FaqSection from './component/FaqSection.jsx'
+import CtaStartSection from './component/CtaStartSection.jsx'
+import Footer from './component/Footer.jsx'
+import ChatWidget from './component/ChatWidget.jsx'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -26,13 +29,16 @@ function App() {
 <Features/>
 <FollowUpSection/>
 <SmartSolutionsSection/>
-<AddTemplateSection/>
+<AddTemplateSection/>s
 <AddEnquiryAndGroupSection/>
 <DashboardHeroSection/>
 <ReportingSection/>
 <VisaInfoSection/>
 <CombinedHistorySection/>
 <FaqSection/>
+<CtaStartSection/>
+<Footer/>
+<ChatWidget/>
     </>
   )
 }
